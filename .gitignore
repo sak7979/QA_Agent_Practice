@@ -1,0 +1,18 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Playwright artifacts
+playwright-report/
+test-results/
+
+# Rider
+.idea/
+
+# Logs
+*.log
